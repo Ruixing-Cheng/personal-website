@@ -5,3 +5,6 @@ out/
 .env*
 *.tsbuildinfo
 .DS_Store
+
+.pages/
+.vercel/
