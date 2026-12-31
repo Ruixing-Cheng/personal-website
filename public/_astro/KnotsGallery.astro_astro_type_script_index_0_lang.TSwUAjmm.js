@@ -1,0 +1,1 @@
+import{n,t}from"./stage.BV_uQYD6.js";var e=document.querySelector(`[data-knots-root]`);if(e){let r=e.dataset.lang===`en`?`en`:`zh`;t(e,{lang:r,loadItems:()=>n()})}
