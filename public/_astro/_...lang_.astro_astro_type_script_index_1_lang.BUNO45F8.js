@@ -1,0 +1,1 @@
+import{r,t}from"./studio-ui.DNwv1jj-.js";var n=document.querySelector(`[data-knots-studio]`);if(n){let e=n.dataset.lang===`en`?`en`:`zh`;t(n,r(),e)}
