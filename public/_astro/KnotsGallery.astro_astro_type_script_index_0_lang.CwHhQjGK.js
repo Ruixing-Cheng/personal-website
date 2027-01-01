@@ -1,0 +1,1 @@
+import{n,t}from"./stage.BfKpbflD.js";var e=document.querySelector(`[data-knots-root]`);if(e){let r=e.dataset.lang===`en`?`en`:`zh`;t(e,{lang:r,loadItems:()=>n(AbortSignal.timeout(15e3))})}
