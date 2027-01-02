@@ -1,4 +1,4 @@
-import{o as e,r as t}from"./meadow.B6YeEv9g.js";import{t as n}from"./cord.B8iVlAXZ.js";import{d as r,f as i,g as a,l,t as s,u as ee}from"./stationery.Cl4S6cli.js";var te=`<svg class="knot-clip" viewBox="0 0 24 44" aria-hidden="true">
+import{o as e,r as t}from"./meadow.Bjsh5gHE.js";import{t as n}from"./cord.B8iVlAXZ.js";import{d as r,f as i,g as a,l,t as s,u as ee}from"./stationery.z5y_NJoN.js";var te=`<svg class="knot-clip" viewBox="0 0 24 44" aria-hidden="true">
   <rect x="6" y="1" width="12" height="39" rx="2" fill="var(--clip-wood)" stroke="var(--clip-stroke)" stroke-width="1.35"/>
   <line x1="12" y1="1" x2="12" y2="40" stroke="var(--clip-stroke)" stroke-width="0.9" opacity="0.5"/>
   <rect x="5" y="17" width="14" height="5" rx="1" fill="var(--clip-pin)" stroke="var(--clip-stroke)" stroke-width="0.9"/>

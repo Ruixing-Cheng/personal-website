@@ -1,0 +1,1 @@
+import{a as e,i}from"./stationery.z5y_NJoN.js";import{t}from"./gallery-boot.DEpS4wNy.js";var r=document.querySelector(`[data-knots-root]`);if(r){let n=r.dataset.lang===`en`?`en`:`zh`;t(r,{lang:n,loadSpaces:()=>e(AbortSignal.timeout(15e3)),loadItems:e=>i({spaceId:e?.id,signal:AbortSignal.timeout(15e3)})})}
